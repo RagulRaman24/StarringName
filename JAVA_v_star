@@ -1,0 +1,548 @@
+import java.util.Scanner;
+
+class Name{
+    public void A(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j<6){
+                    System.out.print("  ");
+                }else if(i>3&&i<8&&j>8&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+        }
+
+ public void B(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j<7&&j>3){
+                    System.out.print("  ");
+                }else if(i>3&&i<8&&j>8&&j<13){
+                    System.out.print("  ");
+                }else if(i>8&&j>16-i&&j<i-1){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+        }
+
+public void C(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&j>3&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void D(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j>3&&j<13){
+                    System.out.print("  ");
+                }else if(i>8&&j>23-i){
+                    System.out.print("  ");
+                }else if(i>8&&j<i-7){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void E(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&j>3&&j<7){
+                    System.out.print("  ");
+                }else if(i>3&&j>9&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void F(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&j<7){
+                    System.out.print("  ");
+                }else if(i>3&&j>9&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void G(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&j>9&&j<13){
+                    System.out.print("  ");
+                }else if(i>3&&i<8&&j>3&&j<7){
+                    System.out.print("  ");
+                }else if(i>3&&i<6&&j>6&&j<10){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void H(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j<6){
+                    System.out.print("  ");
+                }else if(i>3&&i<8&&j>9){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void I(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i<4&&j>3&&j<13){
+                    System.out.print("  ");
+                }else if(i>7&&j>3&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+
+public void J(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i<4&&j>3&&j<13){
+                    System.out.print("  ");
+                }else if(i>7&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void K(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>6&&j>13-i&&j<i+3){
+                    System.out.print("  ");
+                }else if(i>3&&j<11-i){
+                    System.out.print("  ");
+                }else if(i>3&&j>i+5){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void L(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&j>3){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void M(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>17-j&&i<j-6&&j>12){
+                    System.out.print("  ");
+                }else if(i>2&&i<9&&j<14-i){
+                    System.out.print("  ");
+                }else if(i>2&&i<9&&j<4+i){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void N(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>2&&i<9&&j<10-i){
+                    System.out.print("  ");
+                }else if(i>2&&i<9&&j>17-i){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+    
+    public void O(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j>3&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void P(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j>8&&j<13){
+                    System.out.print("  ");
+                }else if(i>3&&j<6){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void Q(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<6&&j>5&&j<13){
+                    System.out.print("  ");
+                }else if(i>6&&i<9&&j<10-i){
+                    System.out.print("  ");
+                }else if(i<7&&j<3){
+                    System.out.print("  ");
+                }else if(i>6&&i<9&&j<10-i){
+                    System.out.print("  ");
+                }else if(i>8&&j>(22-(2*i))){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void R(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j>8&&j<13){
+                    System.out.print("  ");
+                }else if(i>3&&j<9-i){
+                    System.out.print("  ");
+                }else if(i>6&&j<6&&j>11-i){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void S(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&j>9&&j<13){
+                    System.out.print("  ");
+                }else if(i<8&&j>3&&j<6){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void T(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>7&&j<13){
+                    System.out.print("  ");
+                }else if(i<4&&j<13){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void U(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<8&&j>3){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void V(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i<5&&j<6-i){
+                    System.out.print("  ");
+                }else if(i>6&&j<i-5){
+                    System.out.print("  ");
+                }else if(i>2&&i<9&&j>6){
+                    System.out.print("  ");
+                }else if(i>2&&i<6&&j>8-i){
+                    System.out.print("  ");
+                }else if(i>5&&i<9&&j>i-3){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void W(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<7&&j>i){
+                    System.out.print("  ");
+                }else if(i>5&&i<8&&j>11-i){
+                    System.out.print("  ");
+                }else if(i>3&&i<6&&j<i-2){
+                    System.out.print("  ");
+                }else if(i>5&&i<8&&j<9-i){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+
+public void X(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i>3&&i<6&&j>18-i){
+                    System.out.print("  ");
+                }else if(i>5&&i<8&&j>i+7){
+                    System.out.print("  ");
+                }else if(i>3&&i<6&&j<i-2){
+                    System.out.print("  ");
+                }else if(i>5&&i<8&&j<9-i){
+                    System.out.print("  ");
+                }else if(i<5&&j>i&&j<16-i){
+                    System.out.print("  ");
+                }else if(i>6&&j>11-i&&j<i+5){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void Y(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i<4&&j<12-i){
+                    System.out.print("  ");
+                }else if(i>7&&j<i+1){
+                    System.out.print("  ");
+                }else if(i<6&&j>16-i){
+                    System.out.print("  ");
+                }else if(i>5&&j>5+i){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void Z(){
+        for(int i=1;i<=10;i++){
+            for(int j=1;j<=15;j++){
+                if(i<6&&j<12&&j>i+4){
+                    System.out.print("  ");
+                }else if(i>5&&j>4&&j<1+i){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+public void heart(){
+        for(int i=1;i<=13;i++){
+            for(int j=1;j<=15;j++){
+                if(i<7&&j<8-i){
+                    System.out.print("  ");
+                }else if(i>7&&j<i-6){
+                    System.out.print("  ");
+                }else if((i==1&&j==7)||(i==13&&j==7)){
+                    System.out.print("  ");
+                }else if(i>3&&i<7&&j>19-i){
+                    System.out.print("  ");
+                }else if(i>7&&i<11&&j>5+i){
+                    System.out.print("  ");
+                }else if(i==7&&j>12){
+                    System.out.print("  ");
+                }else if((i<3&&j>12+i)||(i>11&&j>26-i)){
+                    System.out.print("  ");
+                }else{
+                    System.out.print("* ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner s=new Scanner(System.in);
+        System.out.print("Enter your name: ");
+        String name=s.next();
+        
+        Name nm=new Name();
+        
+        for(int i=0;i<name.length();i++){
+            char ch=name.charAt(i);
+            if(ch=='a'|| ch=='A'){
+                nm.A();
+                System.out.print("\n");
+            }else if(ch=='b'||ch=='B'){
+                nm.B();
+                System.out.print("\n");
+            }else if(ch=='c'||ch=='C'){
+                nm.C();
+                System.out.print("\n");
+            }else if(ch=='d'||ch=='D'){
+                nm.D();
+                System.out.print("\n");
+            }else if(ch=='e'||ch=='E'){
+                nm.E();
+                System.out.print("\n");
+            }else if(ch=='f'||ch=='F'){
+                nm.F();
+                System.out.print("\n");
+            }else if(ch=='g'||ch=='G'){
+                nm.G();
+                System.out.print("\n");
+            }else if(ch=='h'||ch=='H'){
+                nm.H();
+                System.out.print("\n");
+            }else if(ch=='i'||ch=='I'){
+                nm.I();
+                System.out.print("\n");
+            }else if(ch=='j'||ch=='J'){
+                nm.J();
+                System.out.print("\n");
+            }else if(ch=='k'||ch=='K'){
+                nm.K();
+                System.out.print("\n");
+            }else if(ch=='l'||ch=='L'){
+                nm.L();
+                System.out.print("\n");
+            }else if(ch=='m'||ch=='M'){
+                nm.M();
+                System.out.print("\n");
+            }else if(ch=='n'||ch=='N'){
+                nm.N();
+                System.out.print("\n");
+            }else if(ch=='o'||ch=='O'){
+                nm.O();
+                System.out.print("\n");
+            }else if(ch=='p'||ch=='P'){
+                nm.P();
+                System.out.print("\n");
+            }else if(ch=='q'||ch=='Q'){
+                nm.Q();
+                System.out.print("\n");
+            }else if(ch=='r'||ch=='R'){
+                nm.R();
+                System.out.print("\n");
+            }else if(ch=='s'||ch=='S'){
+                nm.S();
+                System.out.print("\n");
+            }else if(ch=='t'||ch=='T'){
+                nm.T();
+                System.out.print("\n");
+            }else if(ch=='u'||ch=='U'){
+                nm.U();
+                System.out.print("\n");
+            }else if(ch=='v'||ch=='V'){
+                nm.V();
+                System.out.print("\n");
+            }else if(ch=='w'||ch=='W'){
+                nm.W();
+                System.out.print("\n");
+            }else if(ch=='x'||ch=='X'){
+                nm.X();
+                System.out.print("\n");
+            }else if(ch=='y'||ch=='Y'){
+                nm.Y();
+                System.out.print("\n");
+            }else if(ch=='z'||ch=='Z'){
+                nm.Z();
+                System.out.print("\n");
+            }else if(ch=='_'){
+                System.out.println("\n\n\n\n");
+            }
+        }
+    }
+}
